@@ -1,7 +1,7 @@
 ---
 title: "QA가 통과한 경로와 내가 쓰는 경로가 달랐다"
 description: "Kernel 메서드에서는 동작하던 current --prose가 CLI 허용 목록 누락으로 실패한 이유와, CLI 실행 경로 회귀를 추가한 기록."
-publishedAt: 2026-12-01T16:11:39+09:00
+publishedAt: 2026-12-01T16:40:06+09:00
 project: "spec-studio"
 kind: "retrospective"
 tags: ["품질검증"]

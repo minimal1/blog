@@ -1,7 +1,7 @@
 ---
 title: "변경 건 두 개를 동시에 진행해도 서로 막지 않게 만든 방법"
 description: "단일 workflow.json과 전역 출발 기준 검사가 병렬 변경을 막던 지점을 상태 분할과 영향 범위 검사로 좁힌 과정."
-publishedAt: 2026-12-01T16:11:39+09:00
+publishedAt: 2026-12-01T16:40:06+09:00
 project: "spec-studio"
 kind: "build"
 tags: ["의사결정", "품질검증"]
