@@ -1,7 +1,7 @@
 ---
 title: "시안에서만 고친 스타일을 막는 검사를 만들었다"
 description: "Storybook과 제품이 같은 공용 View를 쓰는지, 시안 전용 CSS로 우회하지 않는지 검사하는 UI 코어 정책을 만들고 격리 프로젝트에서 확인한 과정."
-publishedAt: 2026-12-01T16:11:39+09:00
+publishedAt: 2026-12-01T16:40:06+09:00
 project: "spec-studio"
 kind: "build"
 tags: ["Storybook", "디자인시스템", "품질검증"]

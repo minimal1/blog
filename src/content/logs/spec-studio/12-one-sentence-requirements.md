@@ -1,7 +1,7 @@
 ---
 title: "요구사항을 한 문장으로 쓰게 만든 이유"
 description: "그래프 완결성만 보던 요구사항 검증에 문장 규율을 넣고, 승인된 스펙을 기능별 산문 문서로 생성해 지문으로 고정한 과정."
-publishedAt: 2026-12-01T16:11:39+09:00
+publishedAt: 2026-12-01T16:40:06+09:00
 project: "spec-studio"
 kind: "decision"
 tags: ["제품기획", "품질검증"]
