@@ -1,6 +1,6 @@
 ---
-title: "플러그인 화면의 로컬 UI를 공용 요소로 바꾸고, QA가 찾아낸 만료 줄"
-description: "ACP Harbor 플러그인의 남은 로컬 UI를 design-system·product-ui로 전환한 일련의 변경 건 기록. 구현 목록을 먼저 만든 이유, file: 의존성이 게이트를 막은 문제, QA가 찾은 만료 줄 누락과 재검증"
+title: "플러그인에 남은 로컬 UI를 공용 요소로 바꿨다"
+description: "ACP Harbor 플러그인에 남은 로컬 UI를 design-system·product-ui로 전환한 마지막 구간. 구현 목록을 먼저 세우고, file: 의존성이 막은 게이트를 통과한 뒤, QA가 찾은 만료 줄 누락까지 고쳐 전환을 마무리했다."
 publishedAt: 2026-12-03T10:35:00+09:00
 project: "acp-harbor"
 kind: "build"

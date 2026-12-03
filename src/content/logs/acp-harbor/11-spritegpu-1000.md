@@ -8,7 +8,7 @@ tags: ["게임개발", "PoC"]
 draft: false
 ---
 
-DB를 같은 형태로 1,000개 놓고 실행했더니 한 개를 클릭하는 데 거의 2초가 걸렸다. [앞선 Phaser 실험](/blog/projects/acp-harbor/logs/06-aru-plugin-over-godot/)에서는 10만 개를 띄우고도 맵이 움직였다. 라이브러리는 같았지만 각 DB를 그리는 일이 달랐다. 실험은 단순한 박스를 GPU에 묶어 보냈다. 제품 화면은 DB마다 본체와 이름, 엔진, 설비 텍스트를 따로 만들었고, 선택만 바꿔도 장면의 표시를 다시 만드는 구조였다.
+DB를 같은 형태로 1,000개 놓고 실행했더니 한 개를 클릭하는 데 거의 2초가 걸렸다. [앞선 Phaser 실험](/blog/projects/acp-harbor/logs/13-phaser-renderer-benchmark/)에서는 10만 개를 띄우고도 맵이 움직였다. 라이브러리는 같았지만 각 DB를 그리는 일이 달랐다. 실험은 단순한 박스를 GPU에 묶어 보냈다. 제품 화면은 DB마다 본체와 이름, 엔진, 설비 텍스트를 따로 만들었고, 선택만 바꿔도 장면의 표시를 다시 만드는 구조였다.
 
 ![ACP Harbor 화면. 모의 DB 1,000개가 구역에 빼곡히 배치되어 있고 35%로 축소되어 있다](./images/scale1000-before-overview.png)
 
