@@ -3,7 +3,7 @@ title: "Aroffice"
 summary: "Aru에서 동료의 작업을 위성으로 보고, 가까이 다가가 말을 걸어 보는 우주 사무실 플러그인"
 status: "building"
 startedAt: 2026-11-20
-updatedAt: 2026-11-26
+updatedAt: 2026-12-03
 order: 4
 milestones:
   - label: "사각형 사무실에서 접근과 답장 검증"
