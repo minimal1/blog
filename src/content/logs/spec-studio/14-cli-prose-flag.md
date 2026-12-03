@@ -8,7 +8,7 @@ tags: ["품질검증"]
 draft: false
 ---
 
-[요구사항 문장 규율과 현행 산문 문서](/blog/projects/spec-studio/logs/12-one-sentence-requirements/)를 만들면서 `current --prose <capability>`로 확정된 스펙 문서를 읽게 했다. Kernel에는 `currentSpecProse` 메서드가 있었고 CLI 도움말에도 옵션이 적혀 있었다. 그런데 실제로 명령을 치면 `알 수 없는 옵션: --prose`로 실패했다.
+[현행 산문 문서](/blog/projects/spec-studio/logs/17-prose-spec-documents/)를 만들면서 `current --prose <capability>`로 확정된 스펙 문서를 읽게 했다. Kernel에는 `currentSpecProse` 메서드가 있었고 CLI 도움말에도 옵션이 적혀 있었다. 그런데 실제로 명령을 치면 `알 수 없는 옵션: --prose`로 실패했다.
 
 원인은 CLI의 플래그 허용 목록에 `prose`가 빠진 것이었다. 기능을 만든 변경의 QA는 완료 기준을 Kernel 메서드 경로로 확인했다. CLI 실행 경로는 시험하지 않았다. 같은 기능을 두 경로로 제공하면, 한 경로의 통과가 다른 경로의 통과를 뜻하지 않는다.
 
