@@ -1,6 +1,6 @@
 ---
 title: "플러그인 화면의 로컬 UI를 공용 요소로 바꾸고, QA가 찾아낸 만료 줄"
-description: "ACP Harbor 플러그인의 남은 로컬 UI를 design-system·product-ui로 전환한 CHG-006~017 기록. 구현 목록을 먼저 만든 이유, file: 의존성이 게이트를 막은 문제, QA가 찾은 만료 줄 누락과 재검증"
+description: "ACP Harbor 플러그인의 남은 로컬 UI를 design-system·product-ui로 전환한 일련의 변경 건 기록. 구현 목록을 먼저 만든 이유, file: 의존성이 게이트를 막은 문제, QA가 찾은 만료 줄 누락과 재검증"
 publishedAt: 2026-12-03T10:35:00+09:00
 project: "acp-harbor"
 kind: "build"
@@ -12,7 +12,7 @@ draft: false
 
 ## 남은 구현을 먼저 목록으로 만들었다
 
-CHG-006에서 플러그인 화면의 큰 요소를 design-system과 product-ui로 옮겼다. DetailPanel 네 곳, FormField 열세 곳, Button 열한 곳과 InfoRow를 공용 요소로 바꿨다. 그래도 남은 로컬 구현이 있었다. 다음 화면을 바로 고치지 않고, 플러그인 안에 남은 로컬 구현을 전수 조사해 CHG-007부터 CHG-015까지 변경건으로 나눴다.
+첫 전환에서 플러그인 화면의 큰 요소를 design-system과 product-ui로 옮겼다. DetailPanel 네 곳, FormField 열세 곳, Button 열한 곳과 InfoRow를 공용 요소로 바꿨다. 그래도 남은 로컬 구현이 있었다. 다음 화면을 바로 고치지 않고, 플러그인 안에 남은 로컬 구현을 전수 조사해 일련의 변경 건으로 나눴다.
 
 각 변경건은 요구사항과 계획을 먼저 기록하고, Storybook 시안과 플러그인 실제 화면 캡처를 남긴 뒤 게이트를 통과하는 순서로 진행했다. 3×3 커맨드 패드, 선택 정보 패널, 체크박스와 폼 그룹, 위험 버튼, 탭과 목록 섹션, 정책 카드와 대상 목록, 대화상자와 상태 배너, Phaser 씬 팔레트, 상단 바와 진단 표시가 차례로 공용 요소를 쓰게 됐다.
 
@@ -34,7 +34,7 @@ CHG-006에서 플러그인 화면의 큰 요소를 design-system과 product-ui�
 
 ![ACP Harbor 화면. Harbor MySQL의 ACP 접근 권한 창에 사용자와 그룹 grant 행이 표시되고, ALL 행에 만료 시각이 보인다](./images/ui-shared-grant-rows.png)
 
-*CHG-017 QA에서 캡처한 ACP 접근 권한 화면. grant 행의 제목, 상태 배지, 스키마 나열, 만료 시각이 공용 행 골격으로 표시된다.*
+*마지막 전환의 QA에서 캡처한 ACP 접근 권한 화면. grant 행의 제목, 상태 배지, 스키마 나열, 만료 시각이 공용 행 골격으로 표시된다.*
 
 ![ACP Harbor 화면. DB 3개 일괄 삭제 대화상자에 orders-db, catalog-db, events-db와 각 DB의 식별자가 등폭 글꼴로 나열되어 있다](./images/ui-shared-delete-dialog.png)
 
