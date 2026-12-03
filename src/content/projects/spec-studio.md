@@ -26,4 +26,4 @@ Spec Studio는 AI와 제품을 만들 때 기획, 구현, 검증을 한 변경 �
 
 작업은 명령줄 도구로 진행한다. Aru 플러그인에서는 기획서, 작업, 현행 명세를 읽을 수 있고, 시안은 별도 Storybook에서 연다. Spec Studio 자체를 이 방식으로 개발했고, [통곡의 벽의 공용 UI를 준비할 때도 적용했다](/blog/projects/spec-studio/logs/04-storybook-in-wall-of-tears/).
 
-2026-12-02에 이 구조의 개발을 종료했다. 저장소는 구현·기획·검증 이력의 참고 기록으로 남고, 후속 방법론 기획은 eddy-openspec 저장소에서 이어진다. [정리 기록](/blog/projects/spec-studio/logs/15-closing-the-current-structure/)에서 종료 기준과 보존 범위를 읽을 수 있다.
+2026-12-02에 이 구조의 개발을 종료했다. 저장소는 구현·기획·검증 이력의 참고 기록으로 남고, 후속 방법론 기획은 eddy-openspec 저장소에서 이어진다. [종료 결정](/blog/projects/spec-studio/logs/15-closing-the-current-structure/)에서 기준을, [정리 기록](/blog/projects/spec-studio/logs/18-closing-preserved-records/)에서 보존 범위를 읽을 수 있다.
