@@ -3,7 +3,7 @@ title: "Spec Studio"
 summary: "기획서와 Storybook 시안을 함께 검토하고, 실제 코드와 QA를 연결해 다음 작업의 기준을 남기는 제품 개발 도구"
 status: "maintained"
 startedAt: 2026-11-19
-updatedAt: 2026-12-03
+updatedAt: 2026-12-04
 order: 3
 milestones:
   - label: "변경 건 검토와 현행 명세 관리"
