@@ -1,7 +1,7 @@
 ---
 title: "Aroffice"
 summary: "Aru 작업 사이에 동료와 함께 멍때리는 우주 쉼터 플러그인"
-status: "building"
+status: "maintained"
 startedAt: 2026-11-20
 updatedAt: 2026-12-04
 order: 4
@@ -12,7 +12,7 @@ milestones:
     state: "done"
   - label: "음성과 세션 위성을 갖춘 궤도 사무실"
     state: "done"
-  - label: "함께 쉬는 감각과 표현 다듬기"
+  - label: "팀 서버 운영과 표현 다듬기"
     state: "current"
 ---
 
@@ -24,4 +24,4 @@ Aroffice는 Aru에 붙는 원격 쉼터 플러그인이다. 지도에는 중심 
 
 음성은 함께 공전하는 동의한 사람끼리 1:1로 연결된다. 슬롯이 가까울수록 음량이 크고 멀수록 작아진다. 듣기만 참여할 수 있고, 마이크를 꺼도 상대 목소리는 들린다.
 
-지금은 쉼터의 모습을 다듬으며 함께 있는 감각을 시험하는 단계다. [사각형으로 만든 첫 사무실](/blog/projects/aroffice/logs/01-start-with-rectangles/)에서 답장 흐름을 확인했고, [이동을 없앤 과정](/blog/projects/aroffice/logs/06-remove-movement-for-rest-orbit/)에서 쉼터 구조로 전환했다. 일하다가 문득 함께 쉬고 싶어질지는 아직 모른다.
+지금은 팀 서버에 배포해 운영하면서 쉼터의 모습을 다듬는 단계다. [사각형으로 만든 첫 사무실](/blog/projects/aroffice/logs/01-start-with-rectangles/)에서 답장 흐름을 확인했고, [이동을 없앤 과정](/blog/projects/aroffice/logs/06-remove-movement-for-rest-orbit/)에서 쉼터 구조로 전환했다. 일하다가 문득 함께 쉬고 싶어질지는 아직 모른다.
