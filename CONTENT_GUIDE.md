@@ -87,7 +87,7 @@ src/content/
 | --- | --- | --- |
 | `title` | 예 | 화면에 표시할 제품명 |
 | `summary` | 예 | 프로젝트 카드와 소개 영역에 표시되는 요약문 |
-| `status` | 예 | `building`, `testing`, `maintained` 중 하나 |
+| `status` | 예 | `building`, `testing`, `maintained`, `archived` 중 하나 |
 | `startedAt` | 예 | 실제 시작일, `YYYY-MM-DD` |
 | `updatedAt` | 예 | 마지막으로 공개된 실질적 업데이트 날짜, `YYYY-MM-DD` |
 | `order` | 예 | 프로젝트 표시 순서. 작은 숫자가 먼저 나오며 다른 프로젝트와 중복하지 않는다. |
@@ -99,6 +99,7 @@ src/content/
 - `building`: 핵심 기능을 만들거나 제품 방향을 활발히 바꾸는 단계
 - `testing`: 베타, 사용자 검증, 출시 전 안정화 단계
 - `maintained`: 큰 기능 개발보다 운영과 품질 유지를 중심으로 하는 단계
+- `archived`: 개발을 끝내고 기존 결과와 기록을 보존하는 단계
 
 이정표의 `state`는 다음 세 값만 사용한다.
 

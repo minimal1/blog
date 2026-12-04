@@ -23,6 +23,9 @@
   --status-steady-text: #166534;
   --status-steady-surface: #f0fdf4;
   --status-steady-line: #16a34a;
+  --status-archived-text: #475569;
+  --status-archived-surface: #f1f5f9;
+  --status-archived-line: #94a3b8;
   --content-width: 72rem;
   --reading-width: 45rem;
   --radius: 0.8rem;
@@ -56,6 +59,9 @@
   --status-steady-text: #bbf7d0;
   --status-steady-surface: #052e16;
   --status-steady-line: #22c55e;
+  --status-archived-text: #cbd5e1;
+  --status-archived-surface: #1e293b;
+  --status-archived-line: #64748b;
 }
 
 * {

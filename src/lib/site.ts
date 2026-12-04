@@ -7,6 +7,7 @@ export const projectStatuses = {
   building: { label: "개발 중", tone: "active" },
   testing: { label: "테스트 중", tone: "testing" },
   maintained: { label: "운영 중", tone: "steady" },
+  archived: { label: "개발 종료", tone: "archived" },
 } as const;
 
 export const logKinds = {

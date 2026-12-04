@@ -11,6 +11,7 @@ const statusSymbols = {
   active: "●",
   testing: "◆",
   steady: "✓",
+  archived: "■",
 } as const;
 ---
 
@@ -59,5 +60,11 @@ const statusSymbols = {
     border-color: var(--status-steady-line);
     background: var(--status-steady-surface);
     color: var(--status-steady-text);
+  }
+
+  .status--archived {
+    border-color: var(--status-archived-line);
+    background: var(--status-archived-surface);
+    color: var(--status-archived-text);
   }
 </style>
