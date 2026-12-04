@@ -21,7 +21,7 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
-    status: z.enum(["building", "testing", "maintained"]),
+    status: z.enum(["building", "testing", "maintained", "archived"]),
     startedAt: z.coerce.date(),
     updatedAt: z.coerce.date(),
     order: z.number(),
