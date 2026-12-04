@@ -3,7 +3,7 @@ title: "통곡의 벽"
 summary: "익명 스레드로 삽질기를 연재하고, 담소로 이어지는 사내 공유 커뮤니티"
 status: "testing"
 startedAt: 2026-11-12
-updatedAt: 2026-12-04
+updatedAt: 2026-12-05
 order: 1
 milestones:
   - label: "문제와 원칙 정리"
