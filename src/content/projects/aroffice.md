@@ -3,7 +3,7 @@ title: "Aroffice"
 summary: "Aru 작업 사이에 동료와 함께 멍때리는 우주 쉼터 플러그인"
 status: "maintained"
 startedAt: 2026-11-20
-updatedAt: 2026-12-05
+updatedAt: 2026-12-06
 order: 4
 milestones:
   - label: "사각형 사무실에서 접근과 답장 검증"
