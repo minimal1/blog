@@ -3,7 +3,7 @@ title: "Obslog"
 summary: "대상 프로젝트의 커밋·세션·문서를 주기적으로 모아 Astro 블로그 글로 발행하는 Aru 플러그인"
 status: "maintained"
 startedAt: 2026-11-27
-updatedAt: 2026-12-05
+updatedAt: 2026-12-06
 order: 6
 milestones:
   - label: "문제와 발행 흐름 정리"
