@@ -3,7 +3,7 @@ title: "ACP Harbor"
 summary: "QueryPie ACP의 DAC 관리자 기능을 스타크래프트 같은 RTS 인터페이스의 2D 게임으로 옮겨 보는 개발자의 재미 프로젝트"
 status: "building"
 startedAt: 2026-11-16
-updatedAt: 2026-12-06
+updatedAt: 2026-12-07
 order: 2
 milestones:
   - label: "게임화 방향 정의"
