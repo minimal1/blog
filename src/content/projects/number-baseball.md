@@ -3,7 +3,7 @@ title: "숫자야구"
 summary: "아내와 함께 하려고 하루 만에 만들어 배포한 온라인 숫자야구. 1대1 대전과 3·4인 생존전을 지원한다"
 status: "maintained"
 startedAt: 2026-11-27
-updatedAt: 2026-12-06
+updatedAt: 2026-12-07
 order: 5
 links:
   website: "https://minimal1.github.io/minimal-number-baseball/"
