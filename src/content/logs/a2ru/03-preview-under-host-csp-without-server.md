@@ -8,7 +8,7 @@ tags: ["Aru", "품질검증", "배포"]
 draft: false
 ---
 
-A2RU Studio가 제품 미리보기를 연결할 때 Aru 플러그인 화면의 CSP가 Blob URL iframe을 허용하지 않았다. `studio_apply`는 미리보기를 만들지 못하고 `PREVIEW_UNAVAILABLE`로 끝났다. 제품 UI를 보여주려면 로컬 preview 서버를 띄우거나, 호스트 CSP와 격리 요구를 만족하는 다른 실행 경로를 써야 했다.
+A2RU Studio가 제품 미리보기를 연결할 때 Aru 플러그인 화면의 CSP가 Blob URL iframe을 허용하지 않았다. `studio_apply`는 미리보기를 만들지 못하고 `PREVIEW_UNAVAILABLE`로 끝났다. Studio는 제품 UI를 로컬 preview 서버 없이 호스트 CSP 안에서 실행할 경로가 필요했다.
 
 ## Blob 대신 프로젝트 산출물을 읽었다
 
@@ -22,7 +22,7 @@ Runtime은 파일의 realpath가 등록 프로젝트 안에 있는지 확인하�
 
 ## srcdoc iframe은 부모 권한 없이 실행된다
 
-Aru 호스트의 default-src self 정책이 Blob 프레임을 허용하지 않으므로 UI는 sandbox=allow-scripts인 새 srcdoc iframe을 만든다. 부모 origin과 무작위 session ID를 초기화 데이터로 넣고 HTML 문맥에는 base64로 인코딩한 소스만 넣는다. iframe CSP는 nonce가 있는 bootstrap과 module만 실행하고 fetch와 외부 하위 리소스를 차단한다. 이미지와 폰트는 data URL로 허용하고 CSS-in-JS를 위해 inline style은 허용하되 호스트의 상속 CSP도 적용한다.
+UI는 Blob 대신 sandbox=allow-scripts인 새 srcdoc iframe을 만든다. 부모 origin과 무작위 session ID를 초기화 데이터로 넣고 HTML 문맥에는 base64로 인코딩한 소스만 넣는다. iframe CSP는 nonce가 있는 bootstrap과 module만 실행하고 fetch와 외부 하위 리소스를 차단한다. 이미지와 폰트는 data URL로 허용하고 CSS-in-JS를 위해 inline style은 허용하되 호스트의 상속 CSP도 적용한다.
 
 자식 iframe은 부모 origin과 session ID를 받아 부모 메시지를 검증한다. 부모는 수신한 메시지의 source, opaque origin null, session, project, build, render token을 대조한다. 제품 코드는 부모 DOM과 SDK, storage에 접근하지 못하며 임의 plugin.call이나 호스트 SDK도 받지 않는다. UI는 현재 canvas와 view, build의 script와 style ID만 요청하고 파일 경로를 입력받지 않는다. 15초 동안 READY가 오지 않으면 초기화 실패를 안내한다.
 
@@ -40,4 +40,4 @@ Studio 브라우저 하네스는 실제 compiled UI와 Runtime factory, storage 
 
 실제 호스트 수용 검증은 내부 fixture 카탈로그를 사용한 로컬 검증이다. 실제 사내 제품 전체 Catalog나 공개 Registry의 운영 배포, 원격 private Registry 인증, 웹 운영 ModelPort, public 게시, 실제 제품 업무 API는 이 검증에 포함하지 않았다. 브라우저 하네스가 SDK 경계를 대체하므로 실제 앱에서 확인한 흐름을 모든 제품이나 전체 SDK 동작으로 확대하지 않는다.
 
-iframe은 설계상 부모 DOM, SDK, storage, 외부 네트워크에 접근할 수 없다. 제품 코드가 그런 기능을 사용해야 한다면 호스트가 별도 계약으로 연결해야 한다. 실제 앱의 native file picker를 통한 import는 자동화 connector가 대화상자 상태를 읽지 못해 취소했고, 문서 왕복은 초안 복원과 같은 해시 재내보내기로 확인했다. [첫 기록](/blog/projects/a2ru/logs/01-missing-authoring-assets-in-installed-aru/)에서 실제 앱의 iframe과 CSP를 아직 확인하지 못했다고 남긴 부분은 이 검증으로 이어졌다. 다만 실제 Aru 호스트에서의 확인 범위는 내부 fixture에 머문다.
+iframe은 설계상 부모 DOM, SDK, storage, 외부 네트워크에 접근할 수 없다. 제품 코드가 그런 기능을 사용해야 한다면 호스트가 별도 계약으로 연결해야 한다. [첫 기록](/blog/projects/a2ru/logs/01-missing-authoring-assets-in-installed-aru/)에서 실제 앱의 iframe과 CSP를 아직 확인하지 못했다고 남긴 부분은 이번 검증에서 확인했다. 다만 실제 Aru 호스트에서의 확인 범위는 내부 fixture에 머문다.
