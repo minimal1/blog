@@ -5,6 +5,9 @@ on:
   # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches: [ main ]
+  # Rebuild daily so today's count and the streak stay current on days without new logs
+  schedule:
+    - cron: "0 18 * * *" # 03:00 Asia/Seoul
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 

@@ -3,6 +3,8 @@ import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import LogList from "../components/LogList.astro";
+import ActivityHeatmap from "../components/ActivityHeatmap.astro";
+import { buildActivity, dayLabel } from "../lib/activity";
 import {
   publishedLogs,
   sortProjects,
@@ -11,6 +13,7 @@ import {
 
 const projects = sortProjects(await getCollection("projects"));
 const logs = publishedLogs(await getCollection("logs"));
+const activity = buildActivity(logs.map((log) => log.data.publishedAt));
 const logCounts = new Map(
   projects.map((project) => [
     project.id,
@@ -28,10 +31,32 @@ const logCounts = new Map(
       완성된 결과보다 그 사이의 과정을 기록합니다.
     </p>
     <div class="hero__stats" aria-label="블로그 현황">
+      {activity.todayCount > 0 ? (
+        <span><strong>+{activity.todayCount}</strong> 오늘 새 기록</span>
+      ) : (
+        activity.lastDay && (
+          <span>
+            <strong>+{activity.lastDayCount}</strong> {dayLabel(activity.lastDay)} 마지막 기록
+          </span>
+        )
+      )}
+      {activity.currentStreak > 0 ? (
+        <span>
+          <strong>{activity.currentStreak}일</strong> 연속 · 최장 {activity.longestStreak}일
+        </span>
+      ) : (
+        <span><strong>{activity.activeDaysLast30}일</strong> 최근 30일 중 기록</span>
+      )}
       <span><strong>{projects.length}</strong> 프로젝트</span>
       <span><strong>{logs.length}</strong> 공개 기록</span>
       <span><strong>1</strong> 개발자</span>
     </div>
+    <ActivityHeatmap
+      weeks={activity.weeks}
+      today={activity.today}
+      activeDays={activity.activeDays}
+      total={logs.length}
+    />
   </section>
 
   <section class="section" aria-labelledby="projects-heading">
