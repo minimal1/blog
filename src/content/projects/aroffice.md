@@ -1,9 +1,9 @@
 ---
 title: "Aroffice"
 summary: "Aru 작업 사이에 동료와 함께 멍때리는 우주 쉼터 플러그인"
-status: "maintained"
+status: "archived"
 startedAt: 2026-11-20
-updatedAt: 2026-12-08
+updatedAt: 2026-12-17
 order: 4
 milestones:
   - label: "사각형 사무실에서 접근과 답장 검증"
@@ -12,8 +12,8 @@ milestones:
     state: "done"
   - label: "음성과 세션 위성을 갖춘 궤도 사무실"
     state: "done"
-  - label: "팀 서버 운영과 표현 다듬기"
-    state: "current"
+  - label: "팀 서버 배포와 개발 중단"
+    state: "done"
 ---
 
 AI와 하루 종일 대화하다 보면 잠깐 아무것도 하지 않는 시간이 필요하다. 동료들도 일할 때 Aru를 켜 둔다. 업무를 처리하는 자리와 별개로, 같은 공간에 함께 있는 것만으로 쉬는 자리를 만들고 싶었다.
@@ -24,4 +24,4 @@ Aroffice는 Aru에 붙는 원격 쉼터 플러그인이다. 지도에는 중심 
 
 음성은 함께 공전하는 동의한 사람끼리 1:1로 연결된다. 슬롯이 가까울수록 음량이 크고 멀수록 작아진다. 듣기만 참여할 수 있고, 마이크를 꺼도 상대 목소리는 들린다.
 
-지금은 팀 서버에 배포해 운영하면서 쉼터의 모습을 다듬는 단계다. [사각형으로 만든 첫 사무실](/blog/projects/aroffice/logs/01-start-with-rectangles/)에서 답장 흐름을 확인했고, [이동을 없앤 과정](/blog/projects/aroffice/logs/06-remove-movement-for-rest-orbit/)에서 쉼터 구조로 전환했다. 일하다가 문득 함께 쉬고 싶어질지는 아직 모른다.
+2026-12-16에 개발을 중단했다. 추가할 아이디어가 없었고, 생각보다 반응이 없었다는 판단이었다. 마지막 공개 버전은 0.3.27이다. [사각형으로 만든 첫 사무실](/blog/projects/aroffice/logs/01-start-with-rectangles/)에서 답장 흐름을 확인했고, [이동을 없앤 과정](/blog/projects/aroffice/logs/06-remove-movement-for-rest-orbit/)에서 쉼터 구조로 전환했다. 중단 결정과 남은 질문은 [중단 기록](/blog/projects/aroffice/logs/15-stop-for-lack-of-ideas-and-response/)에 정리했다. 코드와 배포 설정, 기록은 저장소에 남아 있다.
