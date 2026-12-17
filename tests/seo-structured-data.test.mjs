@@ -5,7 +5,7 @@ import { createArticleStructuredData, serializeJsonLd } from "../src/lib/structu
 function articleData() {
   return {
     title: "하루 만에 만든 온라인 숫자야구",
-    description: "공유 부담을 줄이기 위한 선택과 아직 확인하지 못한 결과.",
+    description: "규칙과 연출을 정하고 배포한 과정과 아직 확인하지 못한 결과.",
     publishedAt: new Date("2026-11-12T00:00:00.000Z"),
     url: new URL("https://minimal1.github.io/blog/projects/number-baseball/logs/01-one-day-number-baseball"),
     authorUrl: new URL("https://minimal1.github.io/blog/about"),
