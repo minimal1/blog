@@ -9,7 +9,7 @@ description: 프로젝트 소개와 개발 기록을 새로 쓰거나 수정한 
 
 ## 적용 시점과 자료
 
-프로젝트 소개·요약, 개발 기록의 제목·설명·본문을 새로 쓰거나 수정할 때 사용한다. [`CONTENT_GUIDE.md`](../../../CONTENT_GUIDE.md)와 [`WRITING_STYLE.md`](../../../WRITING_STYLE.md)를 먼저 읽고 기존 세 차례 퇴고를 마친 뒤, 발행 상태를 확정하기 전에 이 검토를 수행한다.
+프로젝트 소개·요약, 개발 기록의 제목·설명·본문을 새로 쓰거나 수정할 때 사용한다. [`CONTENT_GUIDE.md`](../../../CONTENT_GUIDE.md)와 [`WRITING_STYLE.md`](../../../WRITING_STYLE.md)를 먼저 읽고 기존 세 차례 퇴고와 [`content-confidentiality-review`](../content-confidentiality-review/SKILL.md)를 마친 뒤, 발행 상태를 확정하기 전에 이 검토를 수행한다.
 
 다음 자료에서 확인한 내용만 근거로 사용한다.
 

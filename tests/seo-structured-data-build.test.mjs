@@ -11,7 +11,7 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 test("build renders safe article data and omits draft routes", async () => {
   const fixtureRoot = await mkdtemp(join(tmpdir(), "blog-structured-data-"));
   const title = 'JSON-LD </script><script>alert("title")</script> 검증';
-  const articlePath = "/blog/projects/wailing-wall/logs/98-structured-data-fixture/";
+  const articlePath = "/blog/projects/number-baseball/logs/98-structured-data-fixture/";
 
   try {
     await Promise.all([
@@ -26,14 +26,14 @@ test("build renders safe article data and omits draft routes", async () => {
 title: ${JSON.stringify(title)}
 description: "빌드에서 실제 JSON-LD 출력을 확인합니다."
 publishedAt: 2026-11-19
-project: "wailing-wall"
+project: "number-baseball"
 kind: "build"
 draft: ${draft}
 ---
 
 테스트에서 생성한 글입니다.
 `;
-    const logs = join(fixtureRoot, "src/content/logs/wailing-wall");
+    const logs = join(fixtureRoot, "src/content/logs/number-baseball");
     await writeFile(join(logs, "98-structured-data-fixture.md"), frontmatter(false));
     await writeFile(join(logs, "99-structured-data-draft.md"), frontmatter(true));
 
@@ -45,7 +45,7 @@ draft: ${draft}
     assert.equal(build.status, 0, `${build.stdout}\n${build.stderr}`);
 
     const html = await readFile(
-      join(fixtureRoot, "dist/projects/wailing-wall/logs/98-structured-data-fixture/index.html"),
+      join(fixtureRoot, "dist/projects/number-baseball/logs/98-structured-data-fixture/index.html"),
       "utf8",
     );
     const scripts = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
@@ -66,7 +66,7 @@ draft: ${draft}
     assert.ok(!scripts[0][1].includes("</script"), "JSON cannot close its script element");
     assert.ok(!html.includes('<script>alert("title")</script>'));
     await assert.rejects(
-      readFile(join(fixtureRoot, "dist/projects/wailing-wall/logs/99-structured-data-draft/index.html")),
+      readFile(join(fixtureRoot, "dist/projects/number-baseball/logs/99-structured-data-draft/index.html")),
       { code: "ENOENT" },
     );
   } finally {

@@ -24,11 +24,11 @@ before(async () => {
 
   for (const draft of [false, true]) {
     const slug = draft ? "99-seo-draft-fixture" : "98-seo-published-fixture";
-    await writeFile(join(fixture, "src/content/logs/acp-harbor", `${slug}.md`), `---
+    await writeFile(join(fixture, "src/content/logs/number-baseball", `${slug}.md`), `---
 title: "Sitemap publication fixture"
 description: "Checks whether publication state controls generated routes."
 publishedAt: 2026-01-01
-project: "acp-harbor"
+project: "number-baseball"
 kind: "build"
 draft: ${draft}
 ---
@@ -67,11 +67,11 @@ test("sitemap lists every generated HTML page using the production /blog base", 
   assert.equal(new Set(urls).size, urls.length, "A page must appear only once.");
   assert.ok(urls.every((url) => url.startsWith(`${site}/blog/`) && url.endsWith("/")));
   assert.ok(urls.includes(`${site}/blog/`));
-  assert.ok(urls.includes(`${site}/blog/projects/acp-harbor/`));
+  assert.ok(urls.includes(`${site}/blog/projects/number-baseball/`));
 });
 
 test("new published logs are discovered automatically while draft logs stay out", async () => {
-  assert.ok(urls.includes(`${site}/blog/projects/acp-harbor/logs/98-seo-published-fixture/`));
+  assert.ok(urls.includes(`${site}/blog/projects/number-baseball/logs/98-seo-published-fixture/`));
   assert.ok(!urls.some((url) => url.includes("99-seo-draft-fixture")));
   const files = await readdir(join(fixture, "dist"), { recursive: true });
   assert.ok(!files.some((path) => path.includes("99-seo-draft-fixture")));

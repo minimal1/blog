@@ -4,15 +4,15 @@ import { createArticleStructuredData, serializeJsonLd } from "../src/lib/structu
 
 function articleData() {
   return {
-    title: "사내 익명 커뮤니티에서 댓글을 없앤 이유",
-    description: "공유 부담을 줄이기 위한 선택과 아직 확인하지 못한 결과.",
+    title: "하루 만에 만든 온라인 숫자야구",
+    description: "규칙과 연출을 정하고 배포한 과정과 아직 확인하지 못한 결과.",
     publishedAt: new Date("2026-11-12T00:00:00.000Z"),
-    url: new URL("https://minimal1.github.io/blog/projects/wailing-wall/logs/01-why-no-comments"),
+    url: new URL("https://minimal1.github.io/blog/projects/number-baseball/logs/01-one-day-number-baseball"),
     authorUrl: new URL("https://minimal1.github.io/blog/about"),
     projectsUrl: new URL("https://minimal1.github.io/blog/projects"),
     project: {
-      name: "통곡의 벽",
-      url: new URL("https://minimal1.github.io/blog/projects/wailing-wall"),
+      name: "숫자야구",
+      url: new URL("https://minimal1.github.io/blog/projects/number-baseball"),
     },
   };
 }
@@ -43,14 +43,14 @@ test("normalizes absolute URLs, keeps /blog, and excludes tracking and fragments
   input.project.url.search = "?source=log";
   const graph = createArticleStructuredData(input);
   const article = graph["@graph"][0];
-  const expected = "https://minimal1.github.io/blog/projects/wailing-wall/logs/01-why-no-comments/";
+  const expected = "https://minimal1.github.io/blog/projects/number-baseball/logs/01-one-day-number-baseball/";
   assert.equal(article.url, expected);
   assert.equal(article["@id"], `${expected}#article`);
   assert.equal(article.mainEntityOfPage["@id"], expected);
   assert.equal(input.url.search, "?utm_source=shared", "input URLs remain unchanged");
   assert.equal(
     graph["@graph"][1].itemListElement[1].item,
-    "https://minimal1.github.io/blog/projects/wailing-wall/",
+    "https://minimal1.github.io/blog/projects/number-baseball/",
   );
 });
 
@@ -59,8 +59,8 @@ test("describes the projects-to-article navigation in consecutive breadcrumb pos
   assert.equal(breadcrumb["@type"], "BreadcrumbList");
   assert.deepEqual(breadcrumb.itemListElement.map(({ name, position }) => ({ name, position })), [
     { name: "프로젝트", position: 1 },
-    { name: "통곡의 벽", position: 2 },
-    { name: "사내 익명 커뮤니티에서 댓글을 없앤 이유", position: 3 },
+    { name: "숫자야구", position: 2 },
+    { name: "하루 만에 만든 온라인 숫자야구", position: 3 },
   ]);
   assert.ok(breadcrumb.itemListElement.every((item) => item["@type"] === "ListItem"));
 });
