@@ -9,6 +9,7 @@
 3. 콘텐츠 작업만 요청받았다면 컴포넌트, 스타일, 컬렉션 스키마를 함께 변경하지 않는다.
 4. 사실 확인, 생각 정리, 문장 작성과 퇴고는 [`WRITING_STYLE.md`](./WRITING_STYLE.md)를 따른다. 이 문서에서 같은 규칙을 반복하지 않는다.
 5. 두 개 이상의 프로젝트를 동시에 작성할 때는 프로젝트별 작업을 분리하고 [`WORKTREE_GUIDE.md`](./WORKTREE_GUIDE.md)를 따른다.
+6. 이 블로그에는 회사와 무관한 내용만 공개한다. 회사 업무·제품·조직·내부 프로젝트가 드러나거나 공개 여부가 불분명한 글은 발행하지 않는다. 세 차례 퇴고 뒤 [`content-confidentiality-review`](./.agents/skills/content-confidentiality-review/SKILL.md)를 먼저 수행하고, 그 뒤에 [`content-seo-review`](./.agents/skills/content-seo-review/SKILL.md)를 수행한다.
 
 ## 콘텐츠 구조
 
@@ -75,7 +76,9 @@ src/content/
 
 새 로그에는 먼저 `draft: true`를 명시한다. 내용과 로컬 미리보기를 확인한 뒤 공개 요청이 명확할 때만 `draft: false`로 바꾸거나 필드를 제거한다.
 
-`WRITING_STYLE.md`의 세 차례 퇴고를 마친 뒤 [콘텐츠 SEO 검토 skill](./.agents/skills/content-seo-review/SKILL.md)을 수행한다. 제목·요약과 본문의 일치, 사실의 출처와 불확실성 등을 항목별 판정과 `파일:줄` 근거로 대화나 작성 권한이 있는 PR 본문에 남긴다. 핵심 사실이 부족하면 사용자에게 확인하고 새 발행을 보류한다. 이 검토는 공개 요청을 대신하지 않는다.
+`WRITING_STYLE.md`의 세 차례 퇴고를 마친 뒤 [회사 기밀 검토 skill](./.agents/skills/content-confidentiality-review/SKILL.md)을 수행한다. 회사·조직·제품 식별 정보, 미공개 정보, 보안·인프라 구조, 내부 코드·식별자, 이미지·개인정보 노출을 항목별 판정과 `파일:줄` 근거로 대화나 작성 권한이 있는 PR 본문에 남긴다. 회사 관련 소재나 해결되지 않은 `revise`·`needs-facts`, 확인된 비밀 정보가 있으면 사용자에게 확인하고 새 발행을 보류한다.
+
+이어서 [콘텐츠 SEO 검토 skill](./.agents/skills/content-seo-review/SKILL.md)을 수행한다. 제목·요약과 본문의 일치, 사실의 출처와 불확실성 등을 항목별 판정과 `파일:줄` 근거로 남기고, 핵심 사실이 부족하면 사용자에게 확인하고 새 발행을 보류한다. 어느 검토도 공개 요청을 대신하지 않는다.
 
 ## 프로젝트 작성 규칙
 
@@ -270,8 +273,10 @@ http://localhost:4321/blog/tags/
 
 사실, 사고, 제목, 본문과 문장에 대한 검토는 `WRITING_STYLE.md`의 최종 체크리스트에서 수행한다.
 
-- [ ] 세 차례 퇴고 뒤 콘텐츠 SEO 검토 skill의 모든 항목에 판정과 근거를 남겼다.
-- [ ] `revise`와 `needs-facts`를 해결했으며, 새 공개라면 사용자의 명확한 공개 요청을 확인했다.
+- [ ] 세 차례 퇴고 뒤 회사 기밀 검토 skill의 모든 항목에 판정과 근거를 남겼고, 회사와 무관한 내용만 공개 대상에 남겼다.
+- [ ] 회사 기밀 검토에서 확인된 비밀 정보가 없고, `revise`와 `needs-facts`를 모두 해결했다. 해결되지 않았다면 발행을 보류했다.
+- [ ] 이어서 콘텐츠 SEO 검토 skill의 모든 항목에 판정과 근거를 남기고, `revise`와 `needs-facts`를 해결했다.
+- [ ] 새 공개라면 사용자의 명확한 공개 요청을 확인했다.
 
 ### 구조와 메타데이터
 
