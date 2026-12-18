@@ -52,7 +52,7 @@ Vite 개발 서버와 `dist` 빌드 결과를 각각 headless Chrome(CDP, 1440×
 
 Worker WebSocket 핸드셰이크 4건은 모두 101로 끝났다. 개발 서버 Origin인 `http://localhost:8123`과 `http://127.0.0.1:8123`에서도 연결에 성공했고, 빌드 미리보기는 `127.0.0.1:8123`에서 성공했다. 실제 Worker와의 1대1에서는 `join`→`start`→`secret`→`locks`→`guess`→`rematch`→`leave`와 `state` 수신을 확인했다. 콘솔 오류, 로그 오류, HTTP 4xx·5xx, 네트워크 로딩 실패는 모두 0이었다. 빌드 결과의 해시된 JavaScript·CSS와 `og.png`는 `/minimal-number-baseball/` 아래에서 200으로 내려왔다.
 
-390×844 모바일 크기에서 로비·대기·비밀 선택 화면을 캡처해 문서 스크롤 크기가 뷰포트를 넘지 않는 것을 확인했다. Vite 전환 직전 파일과 비교하면 CSS와 스크립트 본문은 끝 개행만 다르고, 마크업은 스타일·스크립트 참조만 바뀌었다. 요소 ID 87개는 순서가 같고 인라인 이벤트 속성은 0개다. `og.png`와 `.nojekyll`은 바이트가 같다. 전체 테스트 91개와 OpenSpec strict 검증도 통과했다.
+390×844 모바일 크기에서 로비·대기·비밀 선택 화면을 캡처해 문서 스크롤 크기가 뷰포트를 넘지 않는 것을 확인했다. Vite 전환 직전 `docs/index.html`과 비교하면 CSS와 스크립트 본문은 끝 개행만 다르고, 마크업은 스타일·스크립트 참조만 바뀌었다. 요소 ID 87개는 순서가 같고 인라인 이벤트 속성은 0개다. `og.png`와 `.nojekyll`은 바이트가 같다. 전체 테스트 91개와 OpenSpec strict 검증도 통과했다.
 
 ## 남은 한계
 
