@@ -3,7 +3,7 @@ title: "picdiff"
 summary: "사진 원본과 보정본을 겹쳐 비교하고, 고칠 곳의 번호와 메모를 PDF로 정리하는 브라우저 도구"
 status: "building"
 startedAt: 2026-12-24
-updatedAt: 2026-12-29
+updatedAt: 2026-12-31
 order: 6
 links:
   website: "https://minimal1.github.io/picdiff/"
